@@ -1,0 +1,1 @@
+import{o as e,t}from"./react-DwdSb7ip.js";import{C as n}from"./index-DsrboXrr.js";import{t as r}from"./katex-CQTZOmBb.js";var i=n(),a=e(t()),o=({code:e})=>{let t=(0,a.useMemo)(()=>r.renderToString(e,{displayMode:!1,macros:{"\\href":`\\@secondoftwo`},maxSize:100}),[e]);return(0,i.jsx)(`span`,{dangerouslySetInnerHTML:{__html:t}})};export{o as default};
